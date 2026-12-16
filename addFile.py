@@ -1,4 +1,3 @@
-a = 10
-b = 20
-sum = a + b 
-print("sum is:", sum)
+def sumNumber(a , b):
+   print("sum is:",a + b)
+sumNumber(10,20)   
