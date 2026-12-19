@@ -1,5 +1,3 @@
 this is one line in file one.
 
 this is line two in file one for revert.
-
-this is line three in file one for test.
